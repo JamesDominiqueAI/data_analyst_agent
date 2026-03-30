@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang='en'>
+<head>
+<meta charset='utf-8'/>
+<title>Analysis Report</title>
+<style>
+body{font-family:'Inter','Segoe UI',system-ui,sans-serif;width:100%;margin:0;padding:1rem;color:#1e293b;background:transparent;box-sizing:border-box}
+h1{font-size:1.4rem;color:#4f46e5;border-bottom:2px solid #e0e7ff;padding-bottom:.4rem;margin-top:0}
+h2{font-size:1.15rem;color:#4338ca;margin-top:1.5rem}
+h3{font-size:1rem;color:#334155}
+.meta{color:#64748b;font-size:.85rem}
+.chart{margin:1rem 0}
+.chart img{max-width:100%;border-radius:10px;box-shadow:0 2px 12px rgba(0,0,0,.06);margin:.4rem 0 1rem}
+.findings{background:rgba(248,250,255,.8);padding:1.2rem;border-radius:10px;border:1px solid rgba(99,102,241,.08);margin-top:.8rem}
+code{background:#eef2ff;padding:2px 6px;border-radius:4px;font-size:.88em}
+pre{background:#f1f5f9;padding:.8rem;border-radius:8px;overflow-x:auto;font-size:.85em}
+ul,ol{padding-left:1.4rem} li{margin-bottom:.25rem;line-height:1.6}
+p{line-height:1.6}
+</style>
+</head>
+<body>
+<h1>Data Analysis Report</h1>
+<p class='meta'>Dataset: <code>sample_sales_data.csv</code></p>
+<h2>Findings</h2>
+<div class='findings'>
+<p>Based on the comprehensive analysis of the sales data, I'll now present my findings and recommendations.</p>
+
+<h1>Sales Data Analysis: Key Findings and Recommendations</h1>
+
+<h2>Key Findings</h2>
+
+<h3>Revenue and Performance</h3>
+<ul>
+<li><strong>Strong Year-over-Year Growth</strong>: Revenue increased by 9.51% from 2024 to 2025, while orders grew by 5.88%.</li>
+<li><strong>Category Performance</strong>: Electronics is the top-performing category with total revenue of $1,339,600, followed by Home ($904,000) and Fashion ($666,100).</li>
+<li><strong>Regional Performance</strong>: The North region leads with $1,339,600 in revenue, followed by South ($904,000) and West ($666,100).</li>
+<li><strong>Strong Marketing ROI</strong>: The average return on marketing investment (ROI) is 3.68, indicating effective marketing campaigns across all categories.</li>
+</ul>
+
+<h3>Seasonal Trends</h3>
+<ul>
+<li><strong>Significant December Spike</strong>: December shows 49.63% higher revenue compared to the average month, indicating strong holiday season sales.</li>
+<li><strong>Consistent Monthly Growth</strong>: All categories show gradual revenue increases throughout the year, with steeper growth in Q4.</li>
+<li><strong>Year-over-Year Improvement</strong>: Consistent revenue growth patterns observed from 2024 to 2025 across all months.</li>
+</ul>
+
+<h3>Operational Insights</h3>
+<ul>
+<li><strong>Inventory-Revenue Relationship</strong>: Strong negative correlation (-0.94) between inventory days and revenue, suggesting excessive inventory hurts sales.</li>
+<li><strong>Returns Improvement</strong>: Returns decreased by 5.45% year-over-year despite order growth, indicating improved product quality or customer experience.</li>
+<li><strong>Customer Satisfaction</strong>: Fashion category has the lowest average customer satisfaction (4.11) compared to Electronics (4.50) and Home (4.36).</li>
+</ul>
+
+<h2>Anomalies and Outliers</h2>
+
+<ul>
+<li><strong>Fashion Returns Outliers</strong>: Two significant outliers in Fashion returns were identified in December 2024 (24 returns) and December 2025 (25 returns), both in the West region, with correlating low customer satisfaction scores (3.8 and 3.7).</li>
+<li><strong>Inventory Efficiency Gap</strong>: Fashion has significantly higher average inventory days (34.75) compared to Electronics (21.38) and Home (27.42).</li>
+<li><strong>December Returns Spike</strong>: Returns increase substantially during the December holiday season, particularly in the Fashion category in the West region.</li>
+</ul>
+
+<h2>Trends and Patterns</h2>
+
+<ul>
+<li><strong>Marketing Effectiveness</strong>: Extremely strong positive correlation (0.99) between marketing spend and revenue across all categories.</li>
+<li><strong>Inventory Impact</strong>: Stores with lower inventory days generate 76% more revenue than those with higher inventory days.</li>
+<li><strong>Customer Satisfaction Effect</strong>: Negative correlation (-0.46) between returns and customer satisfaction, showing satisfied customers return fewer items.</li>
+<li><strong>Category Seasonality</strong>: All categories show strong December sales, with Electronics experiencing the most dramatic seasonal lift.</li>
+<li><strong>Returns Rate by Category</strong>: Fashion has the highest returns rate relative to orders, followed by Home, then Electronics.</li>
+</ul>
+
+<h2>Actionable Recommendations</h2>
+
+<ol>
+<li><strong>Optimize Inventory Management</strong>:</li>
+</ol>
+<ul>
+<li>Reduce inventory days, especially in the Fashion category, to align closer to Electronics levels (21 days).</li>
+<li>Implement just-in-time inventory practices to free up capital and increase revenue.</li>
+</ul>
+
+<ol>
+<li><strong>Enhance Fashion Category Performance</strong>:</li>
+</ol>
+<ul>
+<li>Investigate quality issues in Fashion products in the West region to address the high returns rate.</li>
+<li>Develop targeted customer satisfaction initiatives for Fashion to bring ratings closer to Electronics standards.</li>
+</ul>
+
+<ol>
+<li><strong>Leverage Marketing ROI</strong>:</li>
+</ol>
+<ul>
+<li>Increase marketing spend in high-performing Electronics category due to proven strong returns.</li>
+<li>Optimize marketing allocation based on seasonal trends, with increased focus before peak periods.</li>
+</ul>
+
+<ol>
+<li><strong>Regional Strategy Adjustment</strong>:</li>
+</ol>
+<ul>
+<li>Analyze West region underperformance to identify improvement opportunities.</li>
+<li>Replicate North region best practices across other regions.</li>
+</ul>
+
+<ol>
+<li><strong>Holiday Season Planning</strong>:</li>
+</ol>
+<ul>
+<li>Prepare for increased returns processing capacity in December, particularly for Fashion items in the West region.</li>
+<li>Implement pre-holiday quality checks to mitigate the December returns spike.</li>
+</ul>
+
+<h2>Chart Files</h2>
+
+<p>The following chart files have been saved during analysis:</p>
+<ol>
+<li><code>monthly_revenue_trends.png</code> - Tracking revenue changes month-over-month</li>
+<li><code>revenue_by_category.png</code> - Comparison of category revenue performance</li>
+<li><code>revenue_by_region.png</code> - Comparison of regional revenue performance</li>
+<li><code>roi_by_category.png</code> - Return on marketing investment by product category</li>
+<li><code>returns_vs_satisfaction.png</code> - Relationship between returns and customer satisfaction</li>
+<li><code>correlation_heatmap.png</code> - Visual representation of key metric correlations</li>
+<li><code>inventory_vs_revenue.png</code> - Relationship between inventory days and revenue</li>
+<li><code>marketing_vs_revenue.png</code> - Marketing spend impact on revenue by category</li>
+<li><code>seasonal_trends_by_category.png</code> - Monthly revenue patterns by category</li>
+<li><code>returns_rate_by_category.png</code> - Returns as percentage of orders by category</li>
+<li><code>monthly_roi_trends.png</code> - ROI trends throughout the year</li>
+</ol>
+
+<p>This analysis highlights the critical relationship between inventory management and revenue, as well as the need for targeted improvements in the Fashion category, especially in the West region during the holiday season.</p>
+</div>
+<p class='meta' style='margin-top:2rem;text-align:center;color:#999'>Generated by Data Analyst Agent</p>
+</body>
+</html>

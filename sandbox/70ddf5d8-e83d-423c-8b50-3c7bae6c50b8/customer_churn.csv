@@ -1,0 +1,13 @@
+customer_id,plan_type,tenure_months,monthly_bill,support_tickets,logins_last_30_days,nps_score,churned
+C001,Basic,2,29,4,6,3,1
+C002,Pro,18,79,1,24,8,0
+C003,Basic,4,35,3,9,4,1
+C004,Enterprise,26,140,0,31,9,0
+C005,Pro,11,75,2,18,7,0
+C006,Basic,1,25,5,4,2,1
+C007,Pro,7,72,3,12,5,1
+C008,Enterprise,34,155,1,28,8,0
+C009,Basic,9,32,2,14,6,0
+C010,Pro,14,81,1,21,8,0
+C011,Basic,3,30,4,7,3,1
+C012,Enterprise,21,148,1,26,9,0

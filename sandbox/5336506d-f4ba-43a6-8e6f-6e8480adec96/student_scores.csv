@@ -1,0 +1,13 @@
+student_id,school,study_hours,attendance_rate,math_score,reading_score,science_score,extracurricular_hours
+S001,North High,8,0.97,91,88,90,3
+S002,North High,6,0.94,84,82,85,5
+S003,North High,4,0.89,73,76,71,7
+S004,Central Prep,9,0.98,95,93,94,2
+S005,Central Prep,7,0.95,88,86,89,4
+S006,Central Prep,3,0.87,68,72,70,8
+S007,West Academy,5,0.91,79,80,78,6
+S008,West Academy,10,0.99,97,96,98,2
+S009,West Academy,2,0.82,61,66,64,9
+S010,North High,7,0.96,87,85,88,4
+S011,Central Prep,6,0.93,83,84,82,5
+S012,West Academy,4,0.88,72,74,73,7

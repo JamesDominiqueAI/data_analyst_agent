@@ -1,0 +1,13 @@
+date,city,pm25,pm10,no2,o3,temperature_c,humidity
+2025-04-01,Port-au-Prince,18,42,21,31,29,62
+2025-04-02,Port-au-Prince,22,48,24,29,30,60
+2025-04-03,Port-au-Prince,27,55,26,28,31,58
+2025-04-04,Port-au-Prince,34,69,30,26,32,55
+2025-04-05,Port-au-Prince,41,78,34,24,33,53
+2025-04-06,Port-au-Prince,25,50,23,30,30,61
+2025-04-07,Port-au-Prince,19,44,20,33,29,64
+2025-04-08,Port-au-Prince,46,82,37,23,34,50
+2025-04-09,Port-au-Prince,24,47,22,31,30,63
+2025-04-10,Port-au-Prince,21,43,19,34,28,66
+2025-04-11,Port-au-Prince,38,72,32,25,33,52
+2025-04-12,Port-au-Prince,20,45,21,32,29,65

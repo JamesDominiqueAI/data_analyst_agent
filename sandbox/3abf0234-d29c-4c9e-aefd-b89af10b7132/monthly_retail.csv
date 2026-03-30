@@ -1,0 +1,13 @@
+month,region,category,revenue,orders,marketing_spend,returns
+2025-01,North,Electronics,42000,210,9000,8
+2025-02,North,Electronics,43800,218,9200,9
+2025-03,North,Electronics,45100,225,9500,7
+2025-04,North,Electronics,46700,232,9800,10
+2025-05,North,Electronics,48900,245,10100,8
+2025-06,North,Electronics,51200,252,10400,9
+2025-07,North,Electronics,54800,268,11000,8
+2025-08,North,Electronics,56200,274,11200,7
+2025-09,North,Electronics,57900,281,11400,8
+2025-10,North,Electronics,60100,289,11700,7
+2025-11,North,Electronics,64800,305,12600,11
+2025-12,North,Electronics,73500,338,13900,16

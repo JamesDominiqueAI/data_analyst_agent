@@ -1,0 +1,15 @@
+gradio>=4.0.0
+langchain>=0.2.0
+langchain-openai>=0.1.0
+langchain-community>=0.2.0
+langchain-experimental>=0.0.60
+langgraph>=0.2.0
+python-dotenv
+openai>=1.0.0
+pandas
+matplotlib
+seaborn
+scipy
+# Optional: provide SERPER_API_KEY to enable web search via LangChain's GoogleSerperAPIWrapper.
+wikipedia
+pydantic>=2.0.0
